@@ -1,0 +1,39 @@
+===== HƯỚNG DẪN CHẠY WEBSITE APP ĐOÀN =====
+
+1. Cài đặt dependencies:
+   cd appdoan/Website
+   npm install
+
+2. Chạy development server:
+   npm run dev
+
+3. Mở trình duyệt: http://localhost:3000
+
+4. Build production:
+   npm run build
+
+5. Preview production build:
+   npm run preview
+
+===== CẤU HÌNH =====
+
+- Backend URL: Đã cấu hình tại src/config/api.ts
+- Hiện tại đang trỏ đến: http://localhost:8080
+- Thay đổi BASE_URL trong file src/config/api.ts nếu cần
+
+===== TÍNH NĂNG =====
+
+✅ Authentication (Login/Register)
+✅ News & News Detail
+✅ Military Management
+✅ Management (Tiêu biểu, Tư tưởng)
+✅ AI Chat
+✅ Profile & Settings
+✅ Responsive design (Mobile & Desktop)
+✅ TypeScript
+✅ Tailwind CSS
+
+===== ĐĂNG NHẬP =====
+
+Sử dụng tài khoản có sẵn trong Backend hoặc đăng ký mới.
+
